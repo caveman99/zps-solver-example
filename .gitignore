@@ -1,0 +1,8 @@
+# Local configuration (copied from config.example.php)
+/config.php
+
+# Composer dependencies
+/vendor/
+
+# Generated protobuf classes (produced by gen-protos.sh)
+/gen/

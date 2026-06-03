@@ -1,0 +1,25 @@
+{
+    "name": "meshtastic/zps-solver",
+    "description": "Example server-side solver for the Meshtastic ZPS (Zero-GPS Positioning) module",
+    "type": "project",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=8.1",
+        "ext-openssl": "*",
+        "ext-sockets": "*",
+        "ext-pcntl": "*",
+        "php-mqtt/client": "^2.1",
+        "google/protobuf": "^3.25",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "Meshtastic\\ZpsSolver\\": "src/",
+            "GPBMetadata\\": "gen/GPBMetadata/",
+            "Meshtastic\\Protobufs\\": "gen/Meshtastic/Protobufs/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
