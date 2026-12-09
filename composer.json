@@ -9,7 +9,7 @@
         "ext-sockets": "*",
         "ext-pcntl": "*",
         "php-mqtt/client": "^2.1",
-        "google/protobuf": "^3.25",
+        "google/protobuf": "^5.36",
         "guzzlehttp/guzzle": "^7.8"
     },
     "autoload": {
